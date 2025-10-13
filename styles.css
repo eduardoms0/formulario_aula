@@ -1,0 +1,135 @@
+body {
+  font-family: 'Inter', sans-serif;
+  background-color: #f7f7f7;
+  margin: 0;
+}
+
+.container {
+  display: flex;
+  min-height: 100vh;
+}
+
+.form-section {
+  background: #fff;
+  flex: 1;
+  padding: 40px 60px;
+}
+
+.imagem-section {
+  flex: 1;
+  background-color: #ffe7d5;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+.imagem-section h1 {
+  color: #1a1a1a;
+  font-size: 1.8rem;
+}
+
+.imagem-section span {
+  color: #e4572e;
+}
+
+.imagem-section img {
+  max-width: 85%;
+  margin-top: 20px;
+}
+
+form {
+  margin-top: 20px;
+}
+
+label {
+  display: block;
+  font-weight: 600;
+  margin-top: 20px;
+  margin-bottom: 5px;
+}
+
+input, select, textarea {
+  width: 100%;
+  padding: 10px;
+  border-radius: 6px;
+  border: 1px solid #ddd;
+  font-size: 14px;
+}
+
+textarea {
+  min-height: 70px;
+}
+
+.upload-box {
+  border: 2px dashed #ccc;
+  border-radius: 10px;
+  padding: 20px;
+  text-align: center;
+  color: #999;
+  margin-top: 10px;
+}
+
+.turnos, .esportes {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.turno, .esporte {
+  border: 2px solid #ccc;
+  border-radius: 10px;
+  padding: 10px 15px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.turno.ativo, .esporte.ativo {
+  border-color: #e4572e;
+  background: #fff4ee;
+}
+
+.termos {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 20px 0;
+  font-size: 14px;
+}
+
+.termos a {
+  color: #e4572e;
+  text-decoration: none;
+}
+
+.botoes {
+  display: flex;
+  gap: 10px;
+}
+
+button {
+  padding: 10px 18px;
+  border: none;
+  border-radius: 8px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.salvar {
+  background: #fff;
+  border: 1px solid #e4572e;
+  color: #e4572e;
+}
+
+.matricular {
+  background: #e4572e;
+  color: #fff;
+}
+
+.erro-email {
+  color: #e4572e;
+  font-size: 13px;
+  display: block;
+  margin-top: 5px;
+}
